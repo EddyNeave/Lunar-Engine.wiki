@@ -1,0 +1,1 @@
+* Followers may duplicate on map switching (May be the login trigger)
