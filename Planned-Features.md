@@ -1,5 +1,4 @@
-These are the plans I have for the Lunar Engine
-* Update SQlite
+# Lunar Engine planned features
 * Adding descriptions to classes
 * Stat overhaul for modifying adding and removing combat stats in editor
 * Separate Move speed from Speed stat allowing finer control of player characters and NPCs
@@ -7,3 +6,12 @@ These are the plans I have for the Lunar Engine
 * Health and Mana adding to Event Stat Conditions
 * Consumables within editor should allow modifying both Health and Mana
 * Resources to be usable on a timer check if maxhp is 0 (Permanent resources)
+* Add weight tables for modernisation (Drop tables that allow arbitrary weights, can be added to NPC drops, and used in events)
+* Add collision animation in editor for projectiles
+
+# Lunar Engine bugs to be fixed
+* Client character selection to be fixed, class and name information not showing
+* Client "server status" to be fixed
+
+# Lunar Engine cleanup
+* Update SQlite
