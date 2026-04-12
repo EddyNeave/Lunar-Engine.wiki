@@ -8,6 +8,8 @@
 * Resources to be usable on a timer check if maxhp is 0 (Permanent resources)
 * Add weight tables for modernisation (Drop tables that allow arbitrary weights, can be added to NPC drops, and used in events)
 * Add collision animation in editor for projectiles
+* Add search box to item dropdowns in editor
+* Add a bank stack size in item editor to separate bag and bank stack sizes
 
 # Lunar Engine bugs to be fixed
 * Client character selection to be fixed, class and name information not showing
