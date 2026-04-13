@@ -7,3 +7,5 @@
 * Client GUI json files now accept "Text": input for labels, these accepts player variables "\pv{playerVariable}"
 * Project now builds to a dedicated "Build" Folder making test builds easier to access
 * Math expressions added to Common Event, Set variable command, this accepts variable syntax "\pv{playerVariable}"
+* Line breaks in the chatbox text editor support added
+* Chatbox text editor now accepts "\n" parsing
