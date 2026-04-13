@@ -9,3 +9,4 @@
 * Math expressions added to Common Event, Set variable command, this accepts variable syntax "\pv{playerVariable}"
 * Line breaks in the chatbox text editor support added
 * Chatbox text editor now accepts "\n" parsing
+* Currency type items now display at the top of the Buy for and Sell for item lists in the shop editor
