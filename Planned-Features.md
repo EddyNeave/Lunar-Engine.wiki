@@ -10,6 +10,7 @@
 * Add collision animation in editor for projectiles
 * Add search box to item dropdowns in editor
 * Add a bank stack size in item editor to separate bag and bank stack sizes
+* More \{} commands to the text editor for things such as Vitals and Stats
 
 # Lunar Engine bugs to be fixed
 * Client character selection to be fixed, class and name information not showing
