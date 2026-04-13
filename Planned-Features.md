@@ -14,6 +14,7 @@
 # Lunar Engine bugs to be fixed
 * Client character selection to be fixed, class and name information not showing
 * Client "server status" to be fixed
+* Equipment GUI doesn't reset tooltip when equipment is removed
 
 # Lunar Engine cleanup
 * Update SQlite
