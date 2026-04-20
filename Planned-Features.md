@@ -10,9 +10,8 @@
 * Add search box to item dropdowns in editor
 * Add a bank stack size in item editor to separate bag and bank stack sizes
 * More \{} commands to the text editor for things such as Vitals and Stats
-* Remove Plugin support (An in editor solution would be preferred)
-* Remove MySQL
 * Add GUI Editor for modifying client and server side GUI for Adding gui windows and modifying existing ones
+* Clearer hit splashes
 
 # Lunar Engine bugs to be fixed
 * Client character selection to be fixed, class and name information not showing
@@ -21,3 +20,5 @@
 
 # Lunar Engine cleanup
 * Update SQlite
+* Remove Plugin support (An in editor solution would be preferred)
+* Remove MySQL
